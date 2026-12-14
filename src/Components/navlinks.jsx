@@ -1,6 +1,5 @@
 import React from 'react';
 import './navlinks.css';
-import Pdf from '../images/Pascal_Racine-Venne_Resume.pdf';
 import { navLinks } from '../config';
 
 function NavLinks() {
@@ -29,12 +28,12 @@ function NavLinks() {
       </ol>
       <div className='btn'>
         <a
-          href={Pdf}
+          href='https://www.linkedin.com/in/pascal-racine-venne'
           rel='noopener noreferrer'
           target='_blank'
           className='resume-btn'
         >
-          Resume
+          LinkedIn
         </a>
       </div>
     </div>
